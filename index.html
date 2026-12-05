@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FinTech | Home</title>
+
+  <!-- Fonte Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS (CDN) + configuração em arquivo separado -->
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="js/tailwind-config.js"></script>
+</head>
+
+<body class="bg-page font-sans text-ink antialiased">
+  <!-- Ícones reutilizáveis (sprite SVG): evita repetir os mesmos traçados no HTML -->
+  <svg class="absolute h-0 w-0 overflow-hidden" aria-hidden="true" focusable="false">
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M2.25 12 11.2 3.05a1.13 1.13 0 0 1 1.6 0L21.75 12M4.5 9.75V19.5a.75.75 0 0 0 .75.75H9.75v-5.25a.75.75 0 0 1 .75-.75h3a.75.75 0 0 1 .75.75v5.25h4.5a.75.75 0 0 0 .75-.75V9.75"/></symbol>
+    <symbol id="i-swap" viewBox="0 0 24 24"><path d="M7.5 21 3 16.5m0 0L7.5 12M3 16.5h13.5m0-13.5L21 7.5m0 0L16.5 12M21 7.5H7.5"/></symbol>
+    <symbol id="i-wallet" viewBox="0 0 24 24"><path d="M20.25 14.15v4.25a2.25 2.25 0 0 1-2.25 2.25H6a2.25 2.25 0 0 1-2.25-2.25V6.75A2.25 2.25 0 0 1 6 4.5h12a2.25 2.25 0 0 1 2.25 2.25v2.1M20.25 14.15H15a2.25 2.25 0 0 1 0-4.5h5.25v4.5Z"/></symbol>
+    <symbol id="i-cog" viewBox="0 0 24 24"><path d="M9.59 3.94c.09-.54.56-.94 1.11-.94h2.59c.55 0 1.02.4 1.11.94l.2 1.2c.07.4.34.73.7.88.37.15.79.13 1.12-.1l1-.7a1.12 1.12 0 0 1 1.44.13l1.83 1.83c.39.39.44 1 .13 1.44l-.7 1c-.23.33-.25.75-.1 1.12.15.36.48.63.88.7l1.2.2c.54.09.94.56.94 1.11v2.59c0 .55-.4 1.02-.94 1.11l-1.2.2c-.4.07-.73.34-.88.7-.15.37-.13.79.1 1.12l.7 1c.31.44.26 1.05-.13 1.44l-1.83 1.83a1.12 1.12 0 0 1-1.44.13l-1-.7c-.33-.23-.75-.25-1.12-.1-.36.15-.63.48-.7.88l-.2 1.2c-.09.54-.56.94-1.11.94h-2.59c-.55 0-1.02-.4-1.11-.94l-.2-1.2a1.2 1.2 0 0 0-.7-.88c-.37-.15-.79-.13-1.12.1l-1 .7a1.12 1.12 0 0 1-1.44-.13L4.8 17.9a1.12 1.12 0 0 1-.13-1.44l.7-1c.23-.33.25-.75.1-1.12a1.2 1.2 0 0 0-.88-.7l-1.2-.2A1.12 1.12 0 0 1 2.45 13.35v-2.59c0-.55.4-1.02.94-1.11l1.2-.2c.4-.07.73-.34.88-.7.15-.37.13-.79-.1-1.12l-.7-1a1.12 1.12 0 0 1 .13-1.44L6.63 3.36a1.12 1.12 0 0 1 1.44-.13l1 .7c.33.23.75.25 1.12.1.36-.15.63-.48.7-.88l.2-1.2Z"/><path d="M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></symbol>
+    <symbol id="i-key" viewBox="0 0 24 24"><path d="M15.75 5.25a3 3 0 0 1 3 3m3 0a6 6 0 0 1-7.03 5.91c-.56-.1-1.17.06-1.57.47L11.5 16.5H9v2.25H6.75V21H3v-2.88c0-.4.16-.78.44-1.06l5.64-5.64c.41-.41.57-1.01.47-1.57A6 6 0 1 1 21.75 8.25Z"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><path d="M15.75 6a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0ZM4.5 20.12a7.5 7.5 0 0 1 15 0"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><path d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 0 1 2.25-2.25h13.5A2.25 2.25 0 0 1 21 7.5v11.25m-18 0A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75m-18 0v-7.5A2.25 2.25 0 0 1 5.25 9h13.5A2.25 2.25 0 0 1 21 11.25v7.5"/></symbol>
+  </svg>
+
+  <div class="flex min-h-screen">
+
+    <!-- ===== MENU LATERAL ===== -->
+    <aside id="sidebar" class="w-64 shrink-0 bg-white py-6">
+      <p class="px-4 pb-4 text-center text-xl font-semibold tracking-tight lg:pb-6">FinTech</p>
+
+      <div class="px-2.5">
+        <nav aria-label="Menu principal" class="rounded-lg border border-slate-200 p-2.5">
+          <p class="px-1 pb-2 pt-1 text-xs text-slate-500">MENUS</p>
+          <ul class="space-y-2">
+            <li><a href="index.html" aria-current="page" class="flex items-center gap-4 rounded-md bg-neutral-500 px-4 py-3 text-base font-medium text-white"><svg class="h-6 w-6 shrink-0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-home"/></svg> Home</a></li>
+            <li><a href="#" class="flex items-center gap-4 rounded-md border-b border-slate-200 px-4 py-3 text-base font-medium hover:bg-slate-100"><svg class="h-6 w-6 shrink-0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-swap"/></svg> Transações</a></li>
+            <li><a href="#" class="flex items-center gap-4 rounded-md border-b border-slate-200 px-4 py-3 text-base font-medium hover:bg-slate-100"><svg class="h-6 w-6 shrink-0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-wallet"/></svg> Investimentos</a></li>
+            <li><a href="#" class="flex items-center gap-4 rounded-md border-b border-slate-200 px-4 py-3 text-base font-medium hover:bg-slate-100"><svg class="h-6 w-6 shrink-0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-cog"/></svg> Configuração</a></li>
+          </ul>
+        </nav>
+
+        <a href="#" class="mt-4 flex items-center gap-4 rounded-lg border border-slate-200 px-6 py-2.5 text-base font-medium hover:bg-slate-100"><svg class="h-6 w-6 shrink-0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-key"/></svg> Sair</a>
+      </div>
+    </aside>
+
+    <!-- ===== CONTEÚDO ===== -->
+    <div class="min-w-0 flex-1">
+      <main class="mx-auto w-full max-w-[1100px] px-5 pb-10 pt-4">
+
+        <header class="flex items-center justify-between gap-3">
+          <div class="ml-auto flex items-center gap-4">
+            <span class="flex h-10 w-10 items-center justify-center rounded-full border border-slate-200 bg-slate-100 text-slate-600" aria-hidden="true"><svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-moon"/></svg></span>
+            <p class="flex items-center gap-3 rounded-lg border border-slate-200 bg-white px-5 py-2.5 text-sm font-medium"><svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-user"/></svg> Jean Duarte Q.</p>
+          </div>
+        </header>
+
+        <h1 class="sr-only">Painel financeiro</h1>
+
+        <!-- Resumo -->
+        <section aria-label="Resumo financeiro" class="mt-16 grid grid-cols-3 gap-7">
+          <article class="rounded-xl border border-slate-200 bg-white p-4 shadow-sm">
+            <h2 class="text-base font-semibold">Saldo Total</h2>
+            <p class="mt-2 text-3xl font-bold tracking-tight">R$ 6.701,52</p>
+            <p class="mt-2 text-sm text-slate-400">Sem informações do mês anterior</p>
+          </article>
+          <article class="rounded-xl border border-slate-200 bg-white p-4 shadow-sm">
+            <h2 class="text-base font-semibold">Receitas:</h2>
+            <p class="mt-2 text-3xl font-bold tracking-tight">R$ 7.730,00</p>
+            <p class="mt-2 text-sm text-slate-400">Sem informações do mês anterior</p>
+          </article>
+          <article class="rounded-xl border border-slate-200 bg-white p-4 shadow-sm">
+            <h2 class="text-base font-semibold">Despesas:</h2>
+            <p class="mt-2 text-3xl font-bold tracking-tight">R$ 1.028,48</p>
+            <p class="mt-2 text-sm text-slate-400">Sem informações do mês anterior</p>
+          </article>
+        </section>
+
+        <!-- Filtro por tipo -->
+        <div id="filtro-tipo" role="group" aria-label="Filtrar por tipo de transação" class="mt-10 flex flex-wrap justify-end gap-3">
+          <button type="button" data-tipo="todas" aria-pressed="true" class="rounded-full bg-neutral-500 px-5 py-2 text-base font-medium text-white shadow-sm">Todas</button>
+          <button type="button" data-tipo="receita" aria-pressed="false" class="pill rounded-full bg-white px-5 py-2 text-base font-medium shadow-sm hover:bg-slate-100">Receitas</button>
+          <button type="button" data-tipo="despesa" aria-pressed="false" class="pill rounded-full bg-white px-5 py-2 text-base font-medium shadow-sm hover:bg-slate-100">Despesas</button>
+        </div>
+
+        <!-- Filtro por período -->
+        <section aria-label="Filtro por período" class="mt-3 flex items-center justify-between rounded-lg border border-slate-200 bg-white p-3">
+          <div class="inline-flex items-center gap-2 rounded-md border border-slate-200 px-2 py-1 text-sm self-start">
+            <button type="button" id="ano-anterior" aria-label="Ano anterior" class="px-1 hover:text-slate-500">&lt;</button>
+            <span id="ano-label" class="min-w-[3rem] text-center">2026</span>
+            <button type="button" id="ano-proximo" aria-label="Próximo ano" class="px-1 hover:text-slate-500">&gt;</button>
+          </div>
+          <div class="flex flex-wrap items-center gap-3">
+            <div class="inline-flex items-center gap-2 rounded-md border border-slate-200 px-2 py-1 text-sm">
+              <button type="button" id="mes-anterior" aria-label="Mês anterior" class="px-1 hover:text-slate-500">&lt;</button>
+              <span id="mes-label" class="min-w-[4.5rem] text-center">Outubro</span>
+              <button type="button" id="mes-proximo" aria-label="Próximo mês" class="px-1 hover:text-slate-500">&gt;</button>
+            </div>
+            <button type="button" data-escopo="mes" aria-pressed="true" class="flex items-center gap-2 rounded-md border border-slate-300 px-3 py-1.5 text-sm font-medium bg-neutral-500 text-white"><svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-calendar"/></svg> Mês Atual</button>
+            <button type="button" data-escopo="dia" aria-pressed="false" class="flex items-center gap-2 rounded-md border border-slate-300 px-3 py-1.5 text-sm font-medium bg-white"><svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-calendar"/></svg> Dia Atual</button>
+          </div>
+        </section>
+
+        <!-- Histórico de transações -->
+        <section aria-labelledby="titulo-historico" class="mt-3 rounded-lg border border-slate-200 bg-white p-2.5">
+          <div class="flex flex-wrap items-baseline justify-between gap-1 px-3 py-3">
+            <h2 id="titulo-historico" class="text-base font-semibold">Histórico de transações</h2>
+            <p id="contador" class="text-xs text-slate-500" aria-live="polite">6 transações • 03-10-2026</p>
+          </div>
+
+          <div class="overflow-x-auto">
+            <table class="w-full text-left text-sm">
+              <thead>
+                <tr class="bg-slate-100 text-xs uppercase text-slate-500">
+                  <th scope="col" class="px-3 py-3 font-medium">Data</th>
+                  <th scope="col" class="px-3 py-3 font-medium">Título</th>
+                  <th scope="col" class="px-3 py-3 font-medium">Descrição</th>
+                  <th scope="col" class="px-3 py-3 font-medium">Categoria</th>
+                  <th scope="col" class="px-3 py-3 font-medium">Status</th>
+                  <th scope="col" class="px-3 py-3 font-medium text-right">Valor</th>
+                </tr>
+              </thead>
+
+              <tbody id="lista-transacoes">
+                <tr data-tipo="despesa" data-data="2026-10-03" class="border-b border-slate-200">
+                  <td class="whitespace-nowrap px-3 py-4 text-slate-500">03/10/2026</td>
+                  <td class="px-3 py-4 font-semibold">Mercado Central</td>
+                  <td class="px-3 py-4 text-xs text-slate-500">Compra no débito</td>
+                  <td class="px-3 py-4">Alimentação</td>
+                  <td class="px-3 py-4"><span class="inline-flex items-center gap-1.5 rounded-full bg-green-100 px-3 py-1 text-xs font-semibold text-green-700"><span class="h-1.5 w-1.5 rounded-full bg-current"></span>Concluída</span></td>
+                  <td class="whitespace-nowrap px-3 py-4 text-right font-semibold">- R$ 186,40</td>
+                </tr>
+                <tr data-tipo="receita" data-data="2026-10-03" class="border-b border-slate-200">
+                  <td class="whitespace-nowrap px-3 py-4 text-slate-500">03/10/2026</td>
+                  <td class="px-3 py-4 font-semibold">PIX do Fulano</td>
+                  <td class="px-3 py-4 text-xs text-slate-500">Transferência via PIX</td>
+                  <td class="px-3 py-4">Transferência</td>
+                  <td class="px-3 py-4"><span class="inline-flex items-center gap-1.5 rounded-full bg-green-100 px-3 py-1 text-xs font-semibold text-green-700"><span class="h-1.5 w-1.5 rounded-full bg-current"></span>Concluída</span></td>
+                  <td class="whitespace-nowrap px-3 py-4 text-right font-semibold text-green-700">+ R$ 1.250,00</td>
+                </tr>
+                <tr data-tipo="despesa" data-data="2026-10-02" class="border-b border-slate-200">
+                  <td class="whitespace-nowrap px-3 py-4 text-slate-500">02/10/2026</td>
+                  <td class="px-3 py-4 font-semibold">Energia Electrica</td>
+                  <td class="px-3 py-4 text-xs text-slate-500">Débito automático</td>
+                  <td class="px-3 py-4">Moradia</td>
+                  <td class="px-3 py-4"><span class="inline-flex items-center gap-1.5 rounded-full bg-green-100 px-3 py-1 text-xs font-semibold text-green-700"><span class="h-1.5 w-1.5 rounded-full bg-current"></span>Concluída</span></td>
+                  <td class="whitespace-nowrap px-3 py-4 text-right font-semibold">- R$ 342,18</td>
+                </tr>
+                <tr data-tipo="despesa" data-data="2026-10-02" class="border-b border-slate-200">
+                  <td class="whitespace-nowrap px-3 py-4 text-slate-500">02/10/2026</td>
+                  <td class="px-3 py-4 font-semibold">PIX para o Fulano</td>
+                  <td class="px-3 py-4 text-xs text-slate-500">Transferência via PIX</td>
+                  <td class="px-3 py-4">Transference</td>
+                  <td class="px-3 py-4"><span class="inline-flex items-center gap-1.5 rounded-full bg-green-100 px-3 py-1 text-xs font-semibold text-green-700"><span class="h-1.5 w-1.5 rounded-full bg-current"></span>Concluída</span></td>
+                  <td class="whitespace-nowrap px-3 py-4 text-right font-semibold">- R$ 420,00</td>
+                </tr>
+                <tr data-tipo="despesa" data-data="2026-10-01" class="border-b border-slate-200">
+                  <td class="whitespace-nowrap px-3 py-4 text-slate-500">01/10/2026</td>
+                  <td class="px-3 py-4 font-semibold">Netflix</td>
+                  <td class="px-3 py-4 text-xs text-slate-500">Assinatura Mensal</td>
+                  <td class="px-3 py-4">Serviços</td>
+                  <td class="px-3 py-4"><span class="inline-flex items-center gap-1.5 rounded-full bg-green-100 px-3 py-1 text-xs font-semibold text-green-700"><span class="h-1.5 w-1.5 rounded-full bg-current"></span>Concluída</span></td>
+                  <td class="whitespace-nowrap px-3 py-4 text-right font-semibold">- R$ 79,90</td>
+                </tr>
+                <tr data-tipo="receita" data-data="2026-10-01" class="border-b border-slate-200">
+                  <td class="whitespace-nowrap px-3 py-4 text-slate-500">01/10/2026</td>
+                  <td class="px-3 py-4 font-semibold">Salário Mensal</td>
+                  <td class="px-3 py-4 text-xs text-slate-500">Salário ref. ao mês 09</td>
+                  <td class="px-3 py-4">Receita</td>
+                  <td class="px-3 py-4"><span class="inline-flex items-center gap-1.5 rounded-full bg-green-100 px-3 py-1 text-xs font-semibold text-green-700"><span class="h-1.5 w-1.5 rounded-full bg-current"></span>Concluída</span></td>
+                  <td class="whitespace-nowrap px-3 py-4 text-right font-semibold text-green-700">+ R$ 6.480,00</td>
+                </tr>
+              </tbody>
+            </table>
+
+            <p id="sem-resultados" class="hidden px-3 py-10 text-center text-sm text-slate-500">Nenhuma transação encontrada para este filtro.</p>
+          </div>
+
+          <div class="flex items-center justify-between px-3 pb-2 pt-4 text-xs text-slate-500">
+            <p id="exibindo">Exibindo 1–6 de 6</p>
+            <nav aria-label="Paginação" class="flex items-center gap-3">
+              <span aria-hidden="true">&lsaquo;</span>
+              <span aria-current="page" class="flex h-6 w-6 items-center justify-center rounded bg-neutral-900 text-xs font-medium text-white">1</span>
+              <span aria-hidden="true">&rsaquo;</span>
+            </nav>
+          </div>
+        </section>
+
+      </main>
+    </div>
+  </div>
+</body>
+</html>
